@@ -38,6 +38,7 @@ nextLink: false
    * [群](/note/math//group.md)
    * 数论（[一](/note/math//number_theory_1.md), [二](/note/math/number_theory_2.md), [三](/note/math/number_theory_3.md)）
    * [概率](/note/math/probability.md)
+   * [线性代数](/note/math/linear_algebra.md)
  * 密码学
    * [RSA](/note/cryptography/rsa.md)
    * [抛币协议](/note/cryptography/flip_coin.md)
